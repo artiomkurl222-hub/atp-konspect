@@ -2,12 +2,16 @@
 
 🌐 **Открыть конспект онлайн:** https://artiomkurl222-hub.github.io/atp-konspect/
 
+## Содержимое репозитория
+
+- 📄 [index.html](https://github.com/artiomkurl222-hub/atp-konspect/blob/main/index.html) — единый интерактивный конспект (~105 КБ, удобно править прямо в браузере)
+- 🖼️ [images/](https://github.com/artiomkurl222-hub/atp-konspect/tree/main/images) — 33 схемы и таблицы из учебника Корытина (1988)
+- 📷 [photos/](https://github.com/artiomkurl222-hub/atp-konspect/tree/main/photos) — 54 оригинальных фото рукописного конспекта в исходном качестве (photo_01.jpg–photo_54.jpg)
+
 ## Совместное редактирование
 
 - ✏️ **Редактировать текст конспекта прямо в браузере:**  
   https://github.com/artiomkurl222-hub/atp-konspect/edit/main/index.html
-- 🖼️ **Папка со схемами и таблицами (images/):**  
-  https://github.com/artiomkurl222-hub/atp-konspect/tree/main/images
 - 👥 **Выдать доступ соавторам (только для владельца репозитория):**  
   https://github.com/artiomkurl222-hub/atp-konspect/settings/access
 - 🔀 **Одобрить предложенные правки (Pull Requests):**  

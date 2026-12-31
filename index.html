@@ -206,6 +206,11 @@
   }
   details.photo-preview summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--blue); list-style: none; }
   details.photo-preview summary::before { content: "📷 "; }
+  details.photo-preview .img-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px;
+  }
+  details.photo-preview .img-grid figure { padding: 5px; max-width: none; }
+  details.photo-preview .img-grid img { max-height: 210px; width: 100%; object-fit: cover; }
   .img-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; justify-content: center; max-width: 100%; }
   .img-grid figure {
     margin: 0; background: #fff; border: 1px solid var(--border);
@@ -465,6 +470,13 @@
         <li><strong>Гибкое автоматизированное производство (ГАП):</strong> группы автоматизированных МРС с общей СУ и транспортированием, обеспечивающие серийный выпуск, контроль и складирование (современное ГАП — многономенклатурная автоматическая линия со станками ЧПУ от компьютера).</li>
         <li><strong>Виды движений:</strong> <em>главное</em> (резание металла), <em>подачи</em> (снятие нового слоя), <em>вспомогательные</em> (наладка, подвод/отвод, установка/закрепление — не участвуют в резании).</li>
       </ul>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_1–photo_3 · 3 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_01.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №1"><figcaption>photo_01</figcaption></figure>
+          <figure><img src="photos/photo_02.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №2"><figcaption>photo_02</figcaption></figure>
+          <figure><img src="photos/photo_03.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №3"><figcaption>photo_03</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S2 -->
@@ -490,6 +502,12 @@
         <span class="src-badge src-notes">🟦 ИЗ КОНСПЕКТА · photo_4</span>
         <p style="margin-top:6px;">Особенностью <strong>АСУ</strong> является <strong>система ограничения параметров процесса резания</strong>. Занимает промежуточное положение между замкнутым и разомкнутым АУ: замыкание ОС и выработка управляющего сигнала осуществляются <strong>только после превышения контролируемым параметром заданной величины</strong>. Применяется в первую очередь во фрезерных, шлифовальных и токарных станках.</p>
       </div>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_3–photo_4 · 2 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_03.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №3"><figcaption>photo_03</figcaption></figure>
+          <figure><img src="photos/photo_04.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №4"><figcaption>photo_04</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S3a -->
@@ -561,6 +579,16 @@
           <figcaption>График скорости стола v<sub>ст</sub>(t) при строгании (9 участков — перечерчен с photo_8)</figcaption>
         </figure>
       </div>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_4–photo_9 · 6 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_04.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №4"><figcaption>photo_04</figcaption></figure>
+          <figure><img src="photos/photo_05.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №5"><figcaption>photo_05</figcaption></figure>
+          <figure><img src="photos/photo_06.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №6"><figcaption>photo_06</figcaption></figure>
+          <figure><img src="photos/photo_07.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №7"><figcaption>photo_07</figcaption></figure>
+          <figure><img src="photos/photo_08.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №8"><figcaption>photo_08</figcaption></figure>
+          <figure><img src="photos/photo_09.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №9"><figcaption>photo_09</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S3b -->
@@ -595,6 +623,17 @@
 
       <h3>3.7. Электрофизические и электрохимические методы (4 группы)</h3>
       <p>1) <strong>Электроэрозионные</strong> (разряды); 2) <strong>Лучевые (лазерные)</strong>; 3) <strong>Импульсные (ультразвуковые)</strong> (частицы абразива); 4) <strong>Анодного растворения</strong> (положительный электрод).</p>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_9–photo_15 · 7 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_09.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №9"><figcaption>photo_09</figcaption></figure>
+          <figure><img src="photos/photo_10.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №10"><figcaption>photo_10</figcaption></figure>
+          <figure><img src="photos/photo_11.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №11"><figcaption>photo_11</figcaption></figure>
+          <figure><img src="photos/photo_12.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №12"><figcaption>photo_12</figcaption></figure>
+          <figure><img src="photos/photo_13.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №13"><figcaption>photo_13</figcaption></figure>
+          <figure><img src="photos/photo_14.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №14"><figcaption>photo_14</figcaption></figure>
+          <figure><img src="photos/photo_15.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №15"><figcaption>photo_15</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S4 -->
@@ -616,6 +655,15 @@
         <div class="math">J<sub>Т</sub> = v S t<sub>p</sub>; &nbsp; J<sub>ф</sub> = 9,55 B ω<sub>ф</sub> S t<sub>p</sub>; &nbsp; J<sub>Т.П.</sub> = <span class="frac"><span>v S t<sub>p</sub> T</span><span>T + t<sub>д</sub></span></span> (t<sub>д</sub>=t<sub>см</sub>+<span class="frac"><span>K</span><span>E</span></span>); &nbsp; J<sub>ф.с.</sub> = <span class="frac"><span>9,55 B ω<sub>ф</sub> S t<sub>p</sub> T</span><span>K<sub>1</sub>T + K<sub>2</sub></span></span></div>
       </div>
       <p>Износ: <span class="math">h = C B<sup>x5</sup> t<sub>p</sub><sup>x4</sup> S<sup>x3</sup> ω<sub>ф</sub><sup>x2</sup> T<sup>x1</sup></span> (8), <span class="math">K<sub>2</sub> = (K<sub>1</sub>t<sub>см</sub>+K<sub>3</sub>)/h<sub>max</sub></span>. Применяются в <strong>самонастраивающихся СУ режимами резания</strong>.</p>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_16–photo_20 · 5 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_16.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №16"><figcaption>photo_16</figcaption></figure>
+          <figure><img src="photos/photo_17.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №17"><figcaption>photo_17</figcaption></figure>
+          <figure><img src="photos/photo_18.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №18"><figcaption>photo_18</figcaption></figure>
+          <figure><img src="photos/photo_19.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №19"><figcaption>photo_19</figcaption></figure>
+          <figure><img src="photos/photo_20.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №20"><figcaption>photo_20</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S5 -->
@@ -653,6 +701,16 @@
           <li><strong>Оси геометрии:</strong> 2 (токарные), ≥3 (корпусные), ≥5 (сложные/ОЦ). <strong>Главное движение</strong> — макс. мощность. <strong>Подачи</strong> — по контурной скорости. <strong>Смена инструмента:</strong> револьверные головки (6–10) или поворотные/цепные магазины с автооператорами (вне рабочей зоны, до сотен); станочный транспорт (спутники).</li>
         </ul>
       </div>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_20–photo_25 · 6 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_20.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №20"><figcaption>photo_20</figcaption></figure>
+          <figure><img src="photos/photo_21.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №21"><figcaption>photo_21</figcaption></figure>
+          <figure><img src="photos/photo_22.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №22"><figcaption>photo_22</figcaption></figure>
+          <figure><img src="photos/photo_23.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №23"><figcaption>photo_23</figcaption></figure>
+          <figure><img src="photos/photo_24.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №24"><figcaption>photo_24</figcaption></figure>
+          <figure><img src="photos/photo_25.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №25"><figcaption>photo_25</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S6 -->
@@ -778,6 +836,18 @@
           <figcaption>Рис. 7 (перечерчен в SVG с photo_30) — Многооперационный сверлильно-фрезерно-расточной станок с горизонтальным шпинделем и 8 приводами от УЧПУ</figcaption>
         </figure>
       </div>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_25–photo_32 · 8 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_25.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №25"><figcaption>photo_25</figcaption></figure>
+          <figure><img src="photos/photo_26.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №26"><figcaption>photo_26</figcaption></figure>
+          <figure><img src="photos/photo_27.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №27"><figcaption>photo_27</figcaption></figure>
+          <figure><img src="photos/photo_28.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №28"><figcaption>photo_28</figcaption></figure>
+          <figure><img src="photos/photo_29.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №29"><figcaption>photo_29</figcaption></figure>
+          <figure><img src="photos/photo_30.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №30"><figcaption>photo_30</figcaption></figure>
+          <figure><img src="photos/photo_31.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №31"><figcaption>photo_31</figcaption></figure>
+          <figure><img src="photos/photo_32.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №32"><figcaption>photo_32</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S7 -->
@@ -833,6 +903,20 @@
           <figure><img src="images/fig_14.png" loading="lazy" onclick="zoom(this)"><figcaption>Рис. 13 (= Рис. 9.15, с. 276) — Схема ЭП с вентильным двигателем</figcaption></figure>
         </div>
       </div>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_32–photo_41 · 10 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_32.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №32"><figcaption>photo_32</figcaption></figure>
+          <figure><img src="photos/photo_33.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №33"><figcaption>photo_33</figcaption></figure>
+          <figure><img src="photos/photo_34.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №34"><figcaption>photo_34</figcaption></figure>
+          <figure><img src="photos/photo_35.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №35"><figcaption>photo_35</figcaption></figure>
+          <figure><img src="photos/photo_36.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №36"><figcaption>photo_36</figcaption></figure>
+          <figure><img src="photos/photo_37.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №37"><figcaption>photo_37</figcaption></figure>
+          <figure><img src="photos/photo_38.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №38"><figcaption>photo_38</figcaption></figure>
+          <figure><img src="photos/photo_39.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №39"><figcaption>photo_39</figcaption></figure>
+          <figure><img src="photos/photo_40.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №40"><figcaption>photo_40</figcaption></figure>
+          <figure><img src="photos/photo_41.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №41"><figcaption>photo_41</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S8 -->
@@ -904,6 +988,24 @@
           <figure><img src="images/fig_25.png" loading="lazy" onclick="zoom(this)"><figcaption>Рис. 21 (= Рис. 10.8, с. 294) — ВИМ–АМ (~1%)</figcaption></figure>
         </div>
       </div>
+          <details class="photo-preview" data-src="notes"><summary>Оригиналы фото конспекта (photo_41–photo_54 · 14 шт.)</summary>
+        <div class="img-grid">
+          <figure><img src="photos/photo_41.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №41"><figcaption>photo_41</figcaption></figure>
+          <figure><img src="photos/photo_42.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №42"><figcaption>photo_42</figcaption></figure>
+          <figure><img src="photos/photo_43.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №43"><figcaption>photo_43</figcaption></figure>
+          <figure><img src="photos/photo_44.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №44"><figcaption>photo_44</figcaption></figure>
+          <figure><img src="photos/photo_45.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №45"><figcaption>photo_45</figcaption></figure>
+          <figure><img src="photos/photo_46.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №46"><figcaption>photo_46</figcaption></figure>
+          <figure><img src="photos/photo_47.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №47"><figcaption>photo_47</figcaption></figure>
+          <figure><img src="photos/photo_48.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №48"><figcaption>photo_48</figcaption></figure>
+          <figure><img src="photos/photo_49.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №49"><figcaption>photo_49</figcaption></figure>
+          <figure><img src="photos/photo_50.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №50"><figcaption>photo_50</figcaption></figure>
+          <figure><img src="photos/photo_51.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №51"><figcaption>photo_51</figcaption></figure>
+          <figure><img src="photos/photo_52.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №52"><figcaption>photo_52</figcaption></figure>
+          <figure><img src="photos/photo_53.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №53"><figcaption>photo_53</figcaption></figure>
+          <figure><img src="photos/photo_54.jpg" loading="lazy" onclick="zoom(this)" alt="Фото конспекта №54"><figcaption>photo_54</figcaption></figure>
+        </div>
+      </details>
     </section>
 
     <!-- S9 (ALL ADDED) -->
